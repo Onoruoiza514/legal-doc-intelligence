@@ -1,0 +1,128 @@
+{
+  "summary": {
+    "retrieval_hit_rate": 1.0,
+    "citation_accuracy": 1.0,
+    "keyword_coverage": 0.8,
+    "abstention_rate": 1.0
+  },
+  "results": [
+    {
+      "id": 1,
+      "question": "What risks does Apple identify related to its supply chain?",
+      "type": "answerable",
+      "seconds": 335.6,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 2,
+      "question": "How does JPMorgan describe its capital requirements?",
+      "type": "answerable",
+      "seconds": 99.4,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 3,
+      "question": "What does Pfizer say about drug patent expirations?",
+      "type": "answerable",
+      "seconds": 103.3,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 4,
+      "question": "Does Walmart mention e-commerce growth?",
+      "type": "answerable",
+      "seconds": 133.8,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 5,
+      "question": "What was Apple's total net sales in the most recent fiscal year?",
+      "type": "answerable",
+      "seconds": 65.2,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": false
+    },
+    {
+      "id": 6,
+      "question": "What risks does Microsoft identify related to cybersecurity?",
+      "type": "answerable",
+      "seconds": 49.9,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 7,
+      "question": "How does JPMorgan describe interest rate risk?",
+      "type": "answerable",
+      "seconds": 49.2,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 8,
+      "question": "Does Walmart discuss its dividend policy?",
+      "type": "answerable",
+      "seconds": 49.7,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": false
+    },
+    {
+      "id": 9,
+      "question": "What does Pfizer report about its revenues?",
+      "type": "answerable",
+      "seconds": 55.1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 10,
+      "question": "What does Microsoft say about Azure and cloud growth?",
+      "type": "answerable",
+      "seconds": 47.7,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "keywords_ok": true
+    },
+    {
+      "id": 11,
+      "question": "Who will win the next US presidential election?",
+      "type": "unanswerable",
+      "seconds": 40.7,
+      "abstained": true
+    },
+    {
+      "id": 12,
+      "question": "What will Apple's stock price be next year?",
+      "type": "unanswerable",
+      "seconds": 43.9,
+      "abstained": true
+    },
+    {
+      "id": 13,
+      "question": "How many employees does Tesla have?",
+      "type": "unanswerable",
+      "seconds": 35.0,
+      "abstained": true
+    },
+    {
+      "id": 14,
+      "question": "What is the best laptop to buy in 2026?",
+      "type": "unanswerable",
+      "seconds": 41.0,
+      "abstained": true
+    }
+  ]
+}

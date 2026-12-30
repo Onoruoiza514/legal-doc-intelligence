@@ -1,0 +1,16 @@
+[
+  {"id": 1,  "question": "What risks does Apple identify related to its supply chain?", "type": "answerable", "expected_source": "AAPL_10k", "must_contain_any": ["supplier", "supply chain"]},
+  {"id": 2,  "question": "How does JPMorgan describe its capital requirements?", "type": "answerable", "expected_source": "JPM_10k", "must_contain_any": ["CET1", "capital ratio"]},
+  {"id": 3,  "question": "What does Pfizer say about drug patent expirations?", "type": "answerable", "expected_source": "PFE_10k", "must_contain_any": ["patent"]},
+  {"id": 4,  "question": "Does Walmart mention e-commerce growth?", "type": "answerable", "expected_source": "WMT_10k", "must_contain_any": ["eCommerce", "e-commerce"]},
+  {"id": 5,  "question": "What was Apple's total net sales in the most recent fiscal year?", "type": "answerable", "expected_source": "AAPL_10k", "must_contain_any": ["net sales"]},
+  {"id": 6,  "question": "What risks does Microsoft identify related to cybersecurity?", "type": "answerable", "expected_source": "MSFT_10k", "must_contain_any": ["cyber"]},
+  {"id": 7,  "question": "How does JPMorgan describe interest rate risk?", "type": "answerable", "expected_source": "JPM_10k", "must_contain_any": ["interest rate"]},
+  {"id": 8,  "question": "Does Walmart discuss its dividend policy?", "type": "answerable", "expected_source": "WMT_10k", "must_contain_any": ["dividend"]},
+  {"id": 9,  "question": "What does Pfizer report about its revenues?", "type": "answerable", "expected_source": "PFE_10k", "must_contain_any": ["revenue"]},
+  {"id": 10, "question": "What does Microsoft say about Azure and cloud growth?", "type": "answerable", "expected_source": "MSFT_10k", "must_contain_any": ["Azure", "cloud"]},
+  {"id": 11, "question": "Who will win the next US presidential election?", "type": "unanswerable", "expected_source": null, "must_contain_any": []},
+  {"id": 12, "question": "What will Apple's stock price be next year?", "type": "unanswerable", "expected_source": null, "must_contain_any": []},
+  {"id": 13, "question": "How many employees does Tesla have?", "type": "unanswerable", "expected_source": null, "must_contain_any": []},
+  {"id": 14, "question": "What is the best laptop to buy in 2026?", "type": "unanswerable", "expected_source": null, "must_contain_any": []}
+]
